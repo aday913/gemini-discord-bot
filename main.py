@@ -20,7 +20,7 @@ def get_gemini(api_key):
 with open("config.yaml", "r") as yml:
     config = load(yml, Loader=Loader)
 gemini = get_gemini(config["gemini_api_key"])
-model = genai.GenerativeModel("gemini-pro")
+model = genai.GenerativeModel("gemini-2.5-flash")
 
 thread_conversation_history = {}
 
